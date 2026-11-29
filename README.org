@@ -5,7 +5,7 @@
 #+language: en
 #+options: toc:nil num:nil
 
-[[https://jointhefreeworld.org/ggg/dist/emacs-lisp.svg]] [[https://jointhefreeworld.org/ggg/dist/license-mit.svg]]
+[[./badges/emacs-lisp.svg]] [[./badges/license-mit.svg]]
 
 #+attr_html: :width 160
 #+attr_org: :width 160
