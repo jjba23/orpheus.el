@@ -9,6 +9,13 @@ removals.
 
 This project adheres loosely to [[https://semver.org/spec/v2.0.0.html][Semantic Versioning]].
 
+* Unreleased
+
+*** Documentation
+
+- The README wears the v2.3.0 ggg badges: every finish draws a subtler rim,
+  and the collection's own badges take the crystal glass.
+
 * 1.2.0 (2026-11-14)
 
 *** Added
