@@ -1111,7 +1111,7 @@ is not committed at all."
                   #:args (list tag)
                   #:hint "Run `maak release X.Y.Z' with the next version."))
     (log-info "Releasing ~a ~a." package-name version)
-    (release-sync! version)
+    (log-info "SYNC changed: ~a" (release-sync! version))
     (release-refresh!)
     (release-rename! version)
     (release-changelog! version notes)
