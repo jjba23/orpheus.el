@@ -9,6 +9,12 @@ removals.
 
 This project adheres loosely to [[https://semver.org/spec/v2.0.0.html][Semantic Versioning]].
 
+* 1.2.3 (2026-11-30)
+
+** Changed
+
+- Continuous integration: every pull request now runs the suite on Byggsteg.
+
 * 1.2.2 (2026-11-30)
 
 *** Documentation
