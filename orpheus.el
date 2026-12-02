@@ -2,7 +2,7 @@
 
 ;;; Copyright © Josep Bigorra <jjbigorra@gmail.com>
 
-;;; Version: 1.2.4
+;;; Version: 1.2.5
 ;;; Author: Josep Bigorra <jjbigorra@gmail.com>
 ;;; Maintainer: Josep Bigorra <jjbigorra@gmail.com>
 ;;; URL: https://github.com/jjba23/orpheus.el
@@ -71,7 +71,7 @@
 
 ;;; Settings
 
-(defconst orpheus-version "1.2.4"
+(defconst orpheus-version "1.2.5"
   "Version of orpheus.")
 
 (defcustom orpheus-backend 'mpd

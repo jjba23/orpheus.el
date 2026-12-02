@@ -9,6 +9,12 @@ removals.
 
 This project adheres loosely to [[https://semver.org/spec/v2.0.0.html][Semantic Versioning]].
 
+* 1.2.5 (2026-12-02)
+
+** Changed
+
+- MPRIS carries the track number as the integer it asks for, whether a backend read it as a number or as the text a tag held; a track whose tags name its number no longer raises wrong-type-argument in every refresh and in the desktop's now-playing widget.
+
 * 1.2.4 (2026-11-30)
 
 ** Changed
