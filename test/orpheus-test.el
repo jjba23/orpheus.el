@@ -5183,6 +5183,14 @@ A track cut on the host or here is cached separately, because it is the track."
     (should (equal (cdr (assoc "xesam:url" metadata))
                    '(:string "/Music/a.mp3")))))
 
+(ert-deftest orpheus-test/mpris-metadata-takes-a-numbered-track ()
+  "A track number a backend already read as a number is sent, not an error."
+  (let* ((status (orpheus-status-create :songid 1))
+         (track (orpheus-track-create :uri "/Music/a.mp3" :title "Song"
+                                      :trackno 4))
+         (metadata (orpheus-mpris--metadata track status nil)))
+    (should (equal (cdr (assoc "xesam:trackNumber" metadata)) '(:int32 4)))))
+
 (ert-deftest orpheus-test/mpris-metadata-leaves-out-what-it-does-not-know ()
   "An unknown length or tag is absent, not an empty string."
   (let* ((status (orpheus-status-create :songid 1))

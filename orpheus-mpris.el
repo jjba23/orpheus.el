@@ -126,7 +126,9 @@ path that means exactly that."
 
 (defun orpheus-mpris--tags (track)
   "Return the tags of TRACK MPRIS names, each with its D-Bus type."
-  (let ((trackno (orpheus-track-trackno track)))
+  ;; A track number arrives as the text a tag held or as a number a backend
+  ;; already read; MPRIS carries it as an integer either way.
+  (let ((trackno (format "%s" (orpheus-track-trackno track))))
     (append
      (orpheus-mpris--text "xesam:title" (orpheus-track-title track))
      (orpheus-mpris--text "xesam:album" (orpheus-track-album track))
@@ -135,7 +137,7 @@ path that means exactly that."
      (let ((artist (orpheus-track-artist track)))
        (when (and artist (not (string-empty-p artist)))
          (list (cons "xesam:artist" (list :array :string artist)))))
-     (when (and trackno (string-match-p "\\`[0-9]+\\'" trackno))
+     (when (string-match-p "\\`[0-9]+\\'" trackno)
        (list (cons "xesam:trackNumber"
                    (list :int32 (string-to-number trackno))))))))
 
