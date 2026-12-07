@@ -9,6 +9,12 @@ removals.
 
 This project adheres loosely to [[https://semver.org/spec/v2.0.0.html][Semantic Versioning]].
 
+* 1.2.6 (2026-12-07)
+
+** Changed
+
+- Relock the flake inputs.
+
 * 1.2.5 (2026-12-02)
 
 ** Changed
